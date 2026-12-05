@@ -2,9 +2,7 @@
 
 **Live dashboard:** 
 https://public.tableau.com/app/profile/piyush.sathe/viz/BAAssign/Overview?publish=yes
-https://public.tableau.com/app/profile/piyush.sathe/viz/BAAssign/CustomerGroups?publish=yes
-https://public.tableau.com/app/profile/piyush.sathe/viz/BAAssign/ActionList?publish=yes
-https://public.tableau.com/app/profile/piyush.sathe/viz/BAAssign/Overview?publish=yes
+https://public.tableau.com/app/profile/piyush.sathe/viz/BAAssign/Overview
 ## 1. Project Title & Executive Summary
 
 **Problem:** A retailer cannot treat every customer the same way. Which customers should it reward, grow or win back?
