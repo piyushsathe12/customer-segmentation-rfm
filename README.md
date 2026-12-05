@@ -1,7 +1,6 @@
 # Customer Segmentation using RFM and K-Means
 
 **Live dashboard:** 
-https://public.tableau.com/app/profile/piyush.sathe/viz/BAAssign/Overview?publish=yes
 https://public.tableau.com/app/profile/piyush.sathe/viz/BAAssign/Overview
 ## 1. Project Title & Executive Summary
 
